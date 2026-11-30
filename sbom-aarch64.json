@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-24T14:10:29Z",
+  "generated": "2026-11-30T10:03:46Z",
   "image": "vectorcraft",
   "tags": {
     "latest-aarch64": {
-      "app_version": "0.24.1",
+      "app_version": "0.25.0",
       "arch": "aarch64",
-      "generated": "2026-11-24T14:09:34Z",
+      "generated": "2026-11-30T10:02:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.6_18,3"
+            "version": "1.30.7_1,3"
           },
           {
             "licenses": [
@@ -287,7 +287,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           }
         ],
         "go": [],
