@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T16:13:43Z",
+  "generated": "2026-12-16T22:06:44Z",
   "image": "vectorcraft",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.25.3",
+      "app_version": "0.26.0",
       "arch": "amd64",
-      "generated": "2026-12-15T16:13:00Z",
+      "generated": "2026-12-16T22:05:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
