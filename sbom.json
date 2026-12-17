@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T22:06:44Z",
+  "generated": "2026-12-17T23:42:41Z",
   "image": "vectorcraft",
   "tags": {
     "latest-amd64": {
       "app_version": "0.26.0",
       "arch": "amd64",
-      "generated": "2026-12-16T22:05:54Z",
+      "generated": "2026-12-17T23:41:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_1,3"
+            "version": "1.30.9_2,3"
           },
           {
             "licenses": [
