@@ -3,7 +3,7 @@ name: vectorcraft
 x-daemonless:
   title: "VectorCraft"
   icon: ":material-vector-curve:"
-  category: "Photos & Media"
+  category: "Media & Photos"
   description: "Open-source, clean-room reimplementation of Adobe Illustrator in Rust, served as a WebAssembly web app on FreeBSD."
   upstream_url: "https://github.com/storytold/vectorcraft"
   web_url: "https://getartcraft.com/apps/vectorcraft"
